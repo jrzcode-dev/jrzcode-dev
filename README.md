@@ -125,6 +125,7 @@ No se trata solo de enseñar programación, sino de mostrar cómo **transformar 
       <img src="https://img.shields.io/badge/Web_NFC-0e7490?style=flat-square" alt="Web NFC">
       <img src="https://img.shields.io/badge/GitHub_Pages-1f2937?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
       <br><br>
+      <a href="https://youtu.be/zxB5TS46exo">Video tutorial</a> ·
       <a href="https://jrzcode-dev.github.io/leer-nfc-web/">Demo</a> ·
       <a href="https://github.com/jrzcode-dev/leer-nfc-web">Código</a>
     </td>
