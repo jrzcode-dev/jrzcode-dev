@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070a13"/>
+      <stop offset="1" stop-color="#0d1124"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowP" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1b2340" stroke-width="1"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" opacity="0.55"/>
+  <circle cx="170" cy="60" r="260" fill="url(#glowC)"/>
+  <circle cx="1060" cy="280" r="280" fill="url(#glowP)"/>
+
+  <!-- trazos tipo circuito -->
+  <g fill="none" stroke="url(#neon)" stroke-width="2" opacity="0.55">
+    <path d="M0 250 H140 L170 220 H300"/>
+    <path d="M1200 70 H1060 L1030 100 H900"/>
+    <path d="M0 90 H80 L105 115 H190"/>
+    <path d="M1200 240 H1110 L1085 265 H1000"/>
+  </g>
+  <g fill="#22d3ee"><circle cx="300" cy="220" r="4"/><circle cx="190" cy="115" r="4"/></g>
+  <g fill="#a855f7"><circle cx="900" cy="100" r="4"/><circle cx="1000" cy="265" r="4"/></g>
+
+  <!-- logo -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="168" font-size="92" font-weight="800" letter-spacing="4" fill="url(#neon)" filter="url(#blur)" opacity="0.6">&lt;/&gt; JRZCODE</text>
+    <text x="600" y="168" font-size="92" font-weight="800" letter-spacing="4" fill="url(#neon)">&lt;/&gt; JRZCODE</text>
+    <text x="600" y="216" font-size="24" font-weight="600" letter-spacing="10" fill="#e5e7eb">BUILD · LEARN · SHARE · INNOVATE</text>
+    <text x="600" y="258" font-size="18" letter-spacing="1" fill="#8b93a7">Juan Zamora · Ingeniero en Sistemas · El Salvador</text>
+  </g>
+  <rect x="420" y="232" width="360" height="2" fill="url(#neon)" opacity="0.7"/>
+</svg>
