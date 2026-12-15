@@ -34,12 +34,69 @@ Durante **13 años y medio** trabajé en una corporación automotriz con presenc
 
 ## Tecnologías
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-1f2937?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-1f2937?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
-  <img src="https://img.shields.io/badge/PHP-1f2937?style=for-the-badge&logo=php&logoColor=A5A8E0" alt="PHP">
-  <img src="https://img.shields.io/badge/MySQL-1f2937?style=for-the-badge&logo=mysql&logoColor=5FA8D3" alt="MySQL">
-</p>
+<table>
+  <tr>
+    <td><b>Lenguajes</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/C%23-1f2937?style=for-the-badge" alt="C#">
+      <img src="https://img.shields.io/badge/TypeScript-1f2937?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
+      <img src="https://img.shields.io/badge/JavaScript-1f2937?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+      <img src="https://img.shields.io/badge/Python-1f2937?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python">
+      <img src="https://img.shields.io/badge/Swift-1f2937?style=for-the-badge&logo=swift&logoColor=F05138" alt="Swift">
+      <img src="https://img.shields.io/badge/Kotlin-1f2937?style=for-the-badge&logo=kotlin&logoColor=A97BFF" alt="Kotlin">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend & APIs</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/.NET-1f2937?style=for-the-badge&logo=dotnet&logoColor=A78BFA" alt=".NET">
+      <img src="https://img.shields.io/badge/ASP.NET_Core_Web_API-1f2937?style=for-the-badge" alt="ASP.NET Core Web API">
+      <img src="https://img.shields.io/badge/Node.js-1f2937?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
+      <img src="https://img.shields.io/badge/Express-1f2937?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express">
+      <img src="https://img.shields.io/badge/SignalR-1f2937?style=for-the-badge" alt="SignalR">
+      <img src="https://img.shields.io/badge/Swagger-1f2937?style=for-the-badge&logo=swagger&logoColor=85EA2D" alt="Swagger">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Angular-1f2937?style=for-the-badge&logo=angular&logoColor=DD0031" alt="Angular">
+      <img src="https://img.shields.io/badge/React-1f2937?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Mobile & Desktop</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/iOS_·_SwiftUI-1f2937?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="iOS · SwiftUI">
+      <img src="https://img.shields.io/badge/Android-1f2937?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
+      <img src="https://img.shields.io/badge/Electron-1f2937?style=for-the-badge&logo=electron&logoColor=9FEAF9" alt="Electron">
+      <img src="https://img.shields.io/badge/WPF_·_WinForms-1f2937?style=for-the-badge" alt="WPF · WinForms">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/MySQL-1f2937?style=for-the-badge&logo=mysql&logoColor=5FA8D3" alt="MySQL">
+      <img src="https://img.shields.io/badge/SQL_Server-1f2937?style=for-the-badge" alt="SQL Server">
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps & Cloud</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-1f2937?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker">
+      <img src="https://img.shields.io/badge/GitHub_Actions-1f2937?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
+      <img src="https://img.shields.io/badge/AWS-1f2937?style=for-the-badge" alt="AWS">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Artificial Intelligence</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Claude_API-1f2937?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude API">
+      <img src="https://img.shields.io/badge/Claude_Code-1f2937?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code">
+      <img src="https://img.shields.io/badge/AI_Agents-1f2937?style=for-the-badge" alt="AI Agents">
+    </td>
+  </tr>
+</table>
 
 ## JRZCODE
 
